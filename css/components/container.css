@@ -1,0 +1,27 @@
+.container {
+
+  
+  display: flex;              /* enable flexbox layout */
+  flex-direction: column;     /* stack elements vertically */
+  justify-content: center;    /* center vertically */
+  align-items: flex-start;    /* align text/elements to the left */
+  min-height: 10vh;              /* make it take the full viewport height */
+  padding-left: 60px;         /* add breathing space from the left edge */
+  padding-right: 60px;        /* optional — keeps layout balanced */
+  box-sizing: border-box;     /* ensures padding doesn't affect width */
+}
+.form-section {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  text-align: center;
+  padding: 60px 0;
+  background-color: #fffaf0;
+}
+
+.form-section div[data-tf-live] {
+  width: 100%;
+  height: 900px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: block;
+}

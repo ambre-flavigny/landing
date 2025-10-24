@@ -1,0 +1,5 @@
+.btn-matcha {
+
+ background: linear-gradient(135deg, #f7d358, #d4af37);
+  color: white;
+	padding: 14px 28px; /* bigger button */ border: none; border-radius: 8px; /* smoother corners */ color: white; font-weight: bold; font-size: 1.1rem; /* slightly larger text */ cursor: pointer; transition: all 0.3s ease; /* smooth hover animation */ display: inline-block; text-decoration: none; /* if it's a link */ } .btn-matcha:hover { background-color: #57a639; /* deeper matcha shade on hover */ transform: translateY(-2px); /* subtle lift effect */ box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); }
